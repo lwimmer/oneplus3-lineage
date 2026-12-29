@@ -9,6 +9,8 @@ Build files for an unofficial port of LineageOS 24.0 to the OnePlus 3T. The code
 | Vendor files | [arvedviehweger/proprietary_vendor_oneplus](https://github.com/arvedviehweger/proprietary_vendor_oneplus) | `lineage-22.2` |
 | msm8996 HALs, `hardware/oneplus` | pinned in [manifests/op3.xml](manifests/op3.xml) | |
 
+**Download:** test builds are under [Releases](https://github.com/lwimmer/oneplus3-lineage/releases). Read the release notes before installing.
+
 **Experimental, no warranty.** Tested on one phone, a OnePlus 3T (A3003). The OnePlus 3 is untested.
 
 ## Status
@@ -17,6 +19,7 @@ Works in our tests: touch, Wi-Fi, hotspot, USB tethering, mobile data (LTE), cal
 
 Known limits:
 - **VoLTE** is only set up for yesss! (Austria). Other carriers may need an entry in `modemprofile/` and in the CarrierConfig overlay of the device tree.
+- **Emergency calls** are untested. Do not use this on your only phone.
 - **Play Integrity** fails (basic, device and strong).
 - Whether the hardware offload counts hotspot traffic is unclear, so Android may show too little data usage.
 - One unexpected restart with an earlier build was never explained.
