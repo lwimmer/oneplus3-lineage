@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copy to .repo/local_manifests/. The device, kernel and vendor trees are mounted
+     from outside the checkout, so they are not listed here. -->
+<manifest>
+  <!-- LineageOS dropped the msm8996 HALs in 24.0, the xiaomi msm8996 port maintains them -->
+  <project path="hardware/qcom-caf/msm8996" name="Inkypen79/android_hardware_qcom-caf_msm8996" remote="github" revision="92600d38d332f8e6a68e7d95706f8ea69fbc3bdc" upstream="lineage-24.0" />
+  <project path="hardware/qcom-caf/msm8996/audio" name="Inkypen79/android_hardware_qcom-caf_msm8996_audio" remote="github" revision="3a1422f52b23f01106c37ce71516ffd1db07d8e2" upstream="lineage-24.0" />
+  <project path="hardware/qcom-caf/msm8996/display" name="Inkypen79/android_hardware_qcom-caf_msm8996_display" remote="github" revision="8ca6f757c1d501d2c1d02b5b25836d9c7e95349c" upstream="lineage-24.0" />
+  <!-- No 24.0 branch; the msm8953 one did not change between 23.0 and 24.0 -->
+  <project path="hardware/qcom-caf/msm8996/media" name="LineageOS/android_hardware_qcom_media" remote="github" revision="6cd9f642fa82d3da39ec5eef7aad6c158c2fce0f" upstream="lineage-23.0-caf-msm8996" />
+  <project path="hardware/oneplus" name="LineageOS/android_hardware_oneplus" remote="github" revision="83b7265b005040e6c60261a66fd7ed67ed0d91a7" upstream="lineage-24.0" />
+</manifest>

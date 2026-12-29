@@ -1,0 +1,8 @@
+/android/
+/device/
+/kernel/
+/vendor_oneplus/
+/keys/
+/out/
+*.img
+*.zip

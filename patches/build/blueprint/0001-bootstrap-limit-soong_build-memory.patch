@@ -1,0 +1,14 @@
+diff --git a/bootstrap/command.go b/bootstrap/command.go
+index e5f6862..368b452 100644
+--- a/bootstrap/command.go
++++ b/bootstrap/command.go
+@@ -72,6 +72,9 @@ func RunBlueprint(args Args, stopBefore StopBefore, ctx *blueprint.Context, conf
+ 
+ 	if args.NoGC {
+ 		debug.SetGCPercent(-1)
++	} else {
++		// Small build machine: collect earlier than the default of 100.
++		debug.SetGCPercent(40)
+ 	}
+ 
+ 	if args.Cpuprofile != "" {
